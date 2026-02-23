@@ -5,7 +5,7 @@ export default function DashboardPage() {
       <div className="mb-8">
         <h1 className="text-3xl font-bold text-blue-700">Admin Dashboard</h1>
         <p className="text-gray-500 mt-1">
-          Charts and statistics will be displayed here
+          Dynamic charts and trends for clear insights
         </p>
       </div>
 
