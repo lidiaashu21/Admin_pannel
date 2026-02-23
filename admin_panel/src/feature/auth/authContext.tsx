@@ -3,7 +3,7 @@ import { authReducer } from "./authReducer";
 import { AuthState, User } from "./types";
 import { secureStorage } from "../../utils/secureStorage";
 interface AuthContextType extends AuthState {
-  login: (user: User, token: String) => void;
+  login: (user: User, token: string) => void;
   logout: () => void;
 }
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
