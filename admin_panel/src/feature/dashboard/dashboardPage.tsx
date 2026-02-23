@@ -28,7 +28,7 @@ export default function DashboardPage() {
       </div>
 
       {/* Chart Area Placeholder */}
-      <div className="mt-10 bg-white rounded-2xl shadow p-8 text-center text-gray-400">
+      <div className="mt-10 bg-white rounded-3xl shadow p-8 text-center text-gray-400">
         Charts and analytics visualization will be added here
       </div>
     </div>
